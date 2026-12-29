@@ -1,0 +1,11 @@
+{
+  "nameI18n": {
+    "zh-CN": "旁观者·弧鲨"
+  },
+  "descriptionI18n": {
+    "zh-CN": "一条安静的小鲨鱼，在纸面上陪你画画。画久了它会潜水，停笔后再游回来。可以调节不透明度、游速和互动。"
+  },
+  "license": "LicenseRef-Arcfin-NonCommercial",
+  "repository": "https://github.com/yushao74/reverie-plugin-arcfin",
+  "downloadUrl": "https://raw.githubusercontent.com/yushao74/reverie-plugin-arcfin/f442136aa41f1217eff7138d848f2197a9770a36/dist/local.bystander.arcfin.revplugin"
+}
