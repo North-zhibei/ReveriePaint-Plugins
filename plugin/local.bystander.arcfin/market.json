@@ -7,5 +7,5 @@
   },
   "license": "LicenseRef-Arcfin-NonCommercial",
   "repository": "https://github.com/yushao74/reverie-plugin-arcfin",
-  "downloadUrl": "https://github.com/yushao74/reverie-plugin-arcfin/releases/download/v0.21.6/local.bystander.arcfin.revplugin"
+  "downloadUrl": "https://raw.githubusercontent.com/yushao74/reverie-plugin-arcfin/85113b028d6942cecc1e0c4fad9f8c59d2580269/dist/local.bystander.arcfin.revplugin"
 }
