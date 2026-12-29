@@ -1,7 +1,7 @@
 {
   "name": "ReveriePaint Plugins",
   "description": "ReveriePaint 官方插件市场索引目录",
-  "updatedAt": "2026-12-24T10:13:02.434Z",
+  "updatedAt": "2026-12-29T13:55:33.641Z",
   "plugins": [
     {
       "id": "dev.drawingapps.onion-skin",
@@ -36,6 +36,40 @@
       "readmeUrl": "https://reverienook.github.io/ReveriePaint-Plugins/plugin/dev.drawingapps.onion-skin/README.md",
       "readmeI18n": {
         "zh-CN": "https://reverienook.github.io/ReveriePaint-Plugins/plugin/dev.drawingapps.onion-skin/README.zh-CN.md"
+      }
+    },
+    {
+      "id": "local.bystander.arcfin",
+      "name": "Arcfin",
+      "nameI18n": {
+        "zh-CN": "旁观者·弧鲨"
+      },
+      "version": "0.21.7",
+      "minAppVersion": "1.17.0",
+      "maxAppVersion": null,
+      "apiVersion": 1,
+      "type": "script_js",
+      "author": "yushao74",
+      "description": "A quiet shark swims on the visible canvas, dives during long drawing sessions and returns when you pause.",
+      "descriptionI18n": {
+        "zh-CN": "一条安静的小鲨鱼，在纸面上陪你画画。画久了它会潜水，停笔后再游回来。可以调节不透明度、游速和互动。"
+      },
+      "license": "LicenseRef-Arcfin-NonCommercial",
+      "homepage": "https://github.com/yushao74/reverie-plugin-arcfin",
+      "repository": "https://github.com/yushao74/reverie-plugin-arcfin",
+      "category": "",
+      "tags": [],
+      "permissions": [
+        "document_meta",
+        "layer_read"
+      ],
+      "reviewed": true,
+      "manifestUrl": "https://reverienook.github.io/ReveriePaint-Plugins/plugin/local.bystander.arcfin/manifest.json",
+      "downloadUrl": "https://raw.githubusercontent.com/yushao74/reverie-plugin-arcfin/f442136aa41f1217eff7138d848f2197a9770a36/dist/local.bystander.arcfin.revplugin",
+      "pageUrl": "https://github.com/ReverieNook/ReveriePaint-Plugins/tree/main/plugin/local.bystander.arcfin",
+      "readmeUrl": "https://reverienook.github.io/ReveriePaint-Plugins/plugin/local.bystander.arcfin/README.md",
+      "readmeI18n": {
+        "zh-CN": "https://reverienook.github.io/ReveriePaint-Plugins/plugin/local.bystander.arcfin/README.zh-CN.md"
       }
     },
     {
